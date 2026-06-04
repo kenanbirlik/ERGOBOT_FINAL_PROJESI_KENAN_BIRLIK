@@ -15,10 +15,9 @@ Ergobot, masa başı çalışanların duruş bozukluklarını (kamburluk, ekrana
 * **Dil:** C++ (Arduino Framework)
 
 ## 📂 Klasör Yapısı
-* `/src`: Bölünmüş ve modüler hale getirilmiş kaynak kodlar (`Ergobot_V2.ino`, `Config.h`)
-* `/docs`: Akademik proje final raporu (PDF)
-* `/schematics`: Güç dağıtımı ve pin mimarisi şemaları
-* `/media`: Prototip fotoğrafları ve çalışma anı görselleri
+* `/src`: 
+* `/docs`: 
+
 
 ## 🚀 Kurulum
 1. Repoyu klonlayın: `git clone https://github.com/KULLANICI_ADIN/Ergobot-Otonom-Asistan.git`
